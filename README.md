@@ -2,6 +2,10 @@
 
 **-12.5% PPL on raw models with one parameter: γ (decay factor for distant tokens).**
 
+* **📖 Article [RU]:** [Theory and Implementation Details](https://synthcore.org/penrose-kv-szhatie-12-5-ppl-odnim-parametrom-%ce%b3/)
+* **📺 Video Explanation [RU]:** 
+[![Penrose KV Compression](https://img.youtube.com/vi/ujF_RYMwegc/maxresdefault.jpg)](https://youtu.be/ujF_RYMwegc)
+
 ## Key Result
 
 | Model | Best γ | PPL Change | Status |
